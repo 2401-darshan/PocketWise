@@ -2,6 +2,10 @@
 
 A responsive personal expense tracker built with **React + Vite**. It uses browser LocalStorage, so no backend or database is required.
 
+## Live Demo
+
+**[Open PocketWise Expense Tracker](https://pocketwise-exp-tracker.netlify.app/)**
+
 ## Features
 
 - Dashboard with all-time balance and selected-month income/expenses
@@ -13,7 +17,7 @@ A responsive personal expense tracker built with **React + Vite**. It uses brows
 - Responsive sidebar navigation and mobile layout
 - LocalStorage persistence
 
-## Run locally
+## Run Locally
 
 Make sure Node.js (LTS) is installed.
 
@@ -24,14 +28,14 @@ npm run dev
 
 Open the local URL printed by Vite (usually `http://localhost:5173`).
 
-## Production build
+## Production Build
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Project structure
+## Project Structure
 
 ```text
 pocketwise-react/
@@ -44,11 +48,11 @@ pocketwise-react/
     └── styles.css
 ```
 
-## Data and privacy
+## Data and Privacy
 
 Transactions are stored in the current browser using `localStorage`. There is no server or database. Clearing browser site data may erase saved transactions. Export a CSV backup when needed.
 
-## Reset demo data
+## Reset Demo Data
 
 Use the browser developer console:
 
